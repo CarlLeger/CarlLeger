@@ -25,6 +25,18 @@ I specialize in diagnosing complex issues, improving stability, and implementing
 
 ---
 
+## 🔎 Engineering in Practice
+
+> **4 × 100/100 in a documented Lighthouse run**
+>
+> Performance, Accessibility, Best Practices and SEO on my portfolio’s English homepage. Mobile emulation, November 26, 2026. This is a lab result, not real-user data or a ranking claim.
+
+[See the portfolio and test conditions](https://carlleger.github.io/) · [Inspect the measured scores (JSON)](https://carlleger.github.io/assets/data/site-quality.json)
+
+**How I audit a slow site:** an anonymized case walkthrough on separating lab findings from real-user data, prioritizing fixes, and deciding what to retest. [Read the walkthrough](https://carlleger.github.io/case-studies/prefabhomescanada/).
+
+---
+
 # ⚡ Core Focus Areas
 
 ### WordPress & WooCommerce troubleshooting
