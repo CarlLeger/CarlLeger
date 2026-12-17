@@ -1,199 +1,33 @@
-# Carl Leger 👋
+# Carl Leger
 
-**WordPress · WooCommerce · Performance Engineering · Technical SEO**
+**Technical SEO, web performance & web development** · Québec, Canada
 
-Hands-on experience working with **live WordPress and WooCommerce production environments**, focused on structured troubleshooting, performance optimization, and system reliability.
+I help businesses and agencies find what makes a website slow, hard to discover, or difficult to use. I start with a baseline, prioritize fixes, and define how to verify the changes.
 
-I specialize in diagnosing complex issues, improving stability, and implementing **measurable performance improvements** for real ecommerce systems.
+[Portfolio in English](https://carlleger.github.io/) · [Portfolio en français](https://carlleger.github.io/fr/) · [LinkedIn](https://www.linkedin.com/in/carlleger/)
 
----
+## What I work on
 
-## 📊 GitHub Activity
+- **Technical SEO:** indexability, canonicals, bilingual site structure, internal linking, and Search Console diagnostics.
+- **Web performance & ecommerce:** Core Web Vitals, caching, WordPress and WooCommerce troubleshooting, and mobile checkout checks.
+- **Analytics & conversion:** consent-aware GA4, outbound link measurement, and diagnostics for contact and checkout flows.
+- **Web development:** HTML, CSS, JavaScript, Jekyll, Git and GitHub Pages. I use Chrome DevTools and Lighthouse to investigate and validate changes.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CarlLeger&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlLeger&layout=compact&theme=transparent&hide_border=true&langs_count=6" height="170"/>
-</p>
+## Selected work
 
----
+- **[Professional portfolio](https://carlleger.github.io/):** bilingual technical guides and hosting comparisons, with documented test conditions for performance measurements.
+- **[KitchenGearLab](https://kitchengearlab.github.io/):** bilingual product guides with reusable templates, localized navigation, and affiliate link tracking.
+- **[TripGuidely](https://tripguidely.github.io/):** a travel publishing project built around destination guides, internal linking, and booking paths.
+- **[RobotVacuumLab](https://robotvacuumlab.github.io/) and [HomeEspressoLab](https://homeespressolab.github.io/):** product comparison sites organized around buyer questions and related guides.
+- **SteaForms · in development:** an independent serverless project for collecting form submissions and managing inquiries across sites. The code is private.
 
-## 🔥 Contribution Streak
+## Credentials
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CarlLeger&theme=transparent&hide_border=true" />
-</p>
+- [SEO Certification](https://app-na3.hubspot.com/academy/achievements/yfykthk9/en/1/carl-leger/seo) · HubSpot Academy
+- [Introduction to Cybersecurity](https://www.credly.com/badges/879658b1-2c62-4229-8446-a2d412c80f6d) · Cisco course credential
 
----
+## Work with me
 
-# ⚡ Core Focus Areas
+I offer technical SEO audits, web performance diagnostics, and WooCommerce troubleshooting. Client consultations are in French. I’m open to agency and in-house collaborations, as well as remote technical roles.
 
-### WordPress & WooCommerce troubleshooting
-(plugin conflicts, configuration issues, checkout instability)
-
-### Performance optimization
-(Core Web Vitals, TTFB reduction, caching strategies)
-
-### Structured debugging methodology
-(reproduce → isolate → analyze → resolve → validate)
-
-### Cloudflare configuration
-(DNS, CDN, WooCommerce-safe caching rules)
-
-### Production diagnostics
-(log-based debugging, browser performance analysis, environment stability)
-
----
-
-# 🚀 Featured Projects
-
-### TripGuidely
-
-🔗 https://tripguidely.github.io
-
-SEO-driven travel platform designed around **search intent, scalable content architecture, and affiliate booking flows**.
-
-The project focuses on:
-
-- destination travel guides
-- transport guides for major cities
-- yacht charter booking resources
-- internal linking optimized for SEO clusters
-- static architecture optimized for performance
-
----
-
-### RobotVacuumLab
-
-Product review platform focused on **robot vacuum comparisons, buying guides, and SEO-driven product content architecture**.
-
-The project explores:
-
-- product comparison pages
-- search intent optimized review content
-- affiliate-focused information architecture
-- structured internal linking for product clusters
-
----
-
-### CarlLeger.github.io
-
-🔗 https://carlleger.github.io
-
-Personal portfolio focused on **WordPress performance engineering, technical SEO, and WooCommerce reliability investigations.**
-
----
-
-### GA4 Implementation Notes
-
-Documentation covering:
-
-- analytics tracking
-- attribution models
-- measurement workflows
-- debugging GA4 implementations
-
----
-
-# 🧰 Technical Assets
-
-## WordPress & WooCommerce
-
-- troubleshooting workflows for production issues  
-- checkout stability investigations  
-- plugin conflict analysis  
-
-## Performance Engineering
-
-- Core Web Vitals optimization workflows  
-- TTFB reduction observations  
-- ecommerce-safe caching validation  
-
-## Analytics & Technical SEO
-
-- GA4 implementation documentation  
-- attribution and reporting references  
-- technical SEO performance observations  
-
-## Infrastructure & Debugging
-
-- Cloudflare configuration notes  
-- browser debugging workflows  
-- environment reliability documentation  
-
----
-
-# 🛠 Technical Stack
-
-### Core Technologies
-
-WordPress · WooCommerce · PHP · JavaScript · HTML · CSS
-
-### Infrastructure & Tools
-
-Cloudflare · WP-CLI · Git · GitHub · Chrome DevTools
-
-### Environment Fundamentals
-
-NGINX · PHP environments · DNS configuration · HTTP behavior · caching layers
-
----
-
-# 📊 Technical Interests
-
-- Core Web Vitals optimization  
-- WordPress infrastructure reliability  
-- WooCommerce checkout stability  
-- Technical SEO performance  
-- Web performance debugging workflows  
-
----
-
-# 🎓 Certifications
-
-- Google Analytics 4 — Google Skillshop  
-- Google Ads Search — Google Skillshop  
-- HubSpot SEO  
-- HubSpot Inbound Marketing  
-- HubSpot Content Marketing  
-- HubSpot Marketing Hub  
-- Cisco — Introduction to Cybersecurity  
-
----
-
-# 🏅 Credentials
-
-<p>
-  <a href="https://app-na3.hubspot.com/academy/achievements/yfykthk9/en/1/carl-leger/seo">
-    <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/635dba36beb24fec811441fbb8a4ad89.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://app-na3.hubspot.com/academy/achievements/qcblcdxd/en/1/carl-leger/inbound-marketing">
-    <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/e9654e3240c3413db8a09198073d1843.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://app-na3.hubspot.com/academy/achievements/lrb623cg/fr/1/carl-leger/le-marketing-de-contenu">
-    <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/883aa0895d844a21a99156494ea8c1cc.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://app-na3.hubspot.com/academy/achievements/1v0pwgs2/fr/1/carl-leger/marketing-hub-de-hubspot">
-    <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/b67d1da151634285bb00dd8f58448505.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://skillshop.credential.net/7421b259-760d-4392-b301-ae30ce3b222c#acc.CjfTU10F">
-    <img src="https://templates.images.credential.net/17230201349535045056269506016523.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://skillshop.credential.net/3c5819b3-f6fc-45bb-befe-0cd602a05e88">
-    <img src="https://templates.images.credential.net/16692030476507846323162302235838.png" height="70" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://www.credly.com/badges/879658b1-2c62-4229-8446-a2d412c80f6d">
-    <img src="https://images.credly.com/size/680x680/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" height="70" />
-  </a>
-</p>
-
----
-
-# 📬 Availability
-
-Open to **remote WordPress, WooCommerce performance, and technical SEO roles within distributed teams.**
+[View services](https://carlleger.github.io/fr/services/) · [Discuss a project](https://carlleger.github.io/fr/contact/)
